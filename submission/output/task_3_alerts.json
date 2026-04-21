@@ -1,0 +1,76 @@
+{
+  "transcript_id": "T001",
+  "patient_id": "P201",
+  "total_segments": 6,
+  "tools_called": [
+    "get_clinical_guideline",
+    "get_lab_history",
+    "check_drug_interactions",
+    "get_risk_flags"
+  ],
+  "alerts": [
+    {
+      "alert_type": "trend",
+      "priority": "warning",
+      "title": "Elevated Cholesterol with Family History",
+      "detail": "Patient has elevated cholesterol with family history of cardiovascular disease",
+      "suggested_action": "Monitor cholesterol response to hormonal balancing; reassess in 3 months"
+    },
+    {
+      "alert_type": "threshold",
+      "priority": "critical",
+      "title": "Critically Low Testosterone",
+      "detail": "Patient's total testosterone is 14 ng/dL, significantly below optimal range of 30-70 ng/dL for age 40",
+      "suggested_action": "Initiate testosterone replacement therapy with close monitoring"
+    },
+    {
+      "alert_type": "gap",
+      "priority": "info",
+      "title": "Missing Hematocrit Baseline",
+      "detail": "Hematocrit baseline not explicitly discussed before starting testosterone therapy",
+      "suggested_action": "Document baseline hematocrit prior to initiation of testosterone treatment"
+    },
+    {
+      "alert_type": "trend",
+      "priority": "warning",
+      "title": "Elevated Cholesterol with Family History",
+      "detail": "Patient has elevated cholesterol with family history of cardiovascular disease",
+      "suggested_action": "Monitor cholesterol response to hormonal balancing; reassess in 3 months"
+    },
+    {
+      "alert_type": "threshold",
+      "priority": "critical",
+      "title": "Critically Low Testosterone",
+      "detail": "Patient's total testosterone is 14 ng/dL, significantly below optimal range of 30-70 ng/dL for age 40",
+      "suggested_action": "Initiate testosterone replacement therapy with close monitoring"
+    },
+    {
+      "alert_type": "gap",
+      "priority": "info",
+      "title": "Missing Hematocrit Baseline",
+      "detail": "Hematocrit baseline not explicitly discussed before starting testosterone therapy",
+      "suggested_action": "Document baseline hematocrit prior to initiation of testosterone treatment"
+    },
+    {
+      "alert_type": "threshold",
+      "priority": "critical",
+      "title": "Critically Low Testosterone",
+      "detail": "Patient's total testosterone is 14 ng/dL, significantly below optimal range of 30-70 ng/dL for age 40",
+      "suggested_action": "Initiate testosterone replacement therapy with close monitoring"
+    },
+    {
+      "alert_type": "gap",
+      "priority": "info",
+      "title": "Missing Hematocrit Baseline",
+      "detail": "Hematocrit baseline not explicitly discussed before starting testosterone therapy",
+      "suggested_action": "Document baseline hematocrit prior to initiation of testosterone treatment"
+    },
+    {
+      "alert_type": "trend",
+      "priority": "warning",
+      "title": "Elevated Cholesterol with Family History",
+      "detail": "Patient has elevated cholesterol with family history of cardiovascular disease",
+      "suggested_action": "Monitor cholesterol response to hormonal balancing; reassess in 3 months"
+    }
+  ]
+}

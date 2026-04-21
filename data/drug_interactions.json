@@ -1,0 +1,94 @@
+{
+  "interactions": [
+    {
+      "interaction_id": "DI001",
+      "drug_a": "Testosterone",
+      "drug_b": "Anastrozole",
+      "severity": "info",
+      "description": "Anastrozole is commonly co-prescribed with testosterone to manage estradiol conversion via aromatase inhibition. Monitor estradiol levels to avoid over-suppression.",
+      "monitoring": ["estradiol"],
+      "action_required": "monitor"
+    },
+    {
+      "interaction_id": "DI002",
+      "drug_a": "Testosterone",
+      "drug_b": "Warfarin",
+      "severity": "major",
+      "description": "Testosterone may increase the anticoagulant effect of warfarin, increasing bleeding risk. INR should be monitored closely when starting or adjusting testosterone.",
+      "monitoring": ["INR", "signs_of_bleeding"],
+      "action_required": "adjust_dose_and_monitor"
+    },
+    {
+      "interaction_id": "DI003",
+      "drug_a": "Testosterone",
+      "drug_b": "Insulin",
+      "severity": "moderate",
+      "description": "Testosterone may improve insulin sensitivity, potentially requiring insulin dose reduction. Monitor blood glucose more frequently when initiating testosterone therapy in diabetic patients.",
+      "monitoring": ["fasting_glucose", "hba1c"],
+      "action_required": "monitor"
+    },
+    {
+      "interaction_id": "DI004",
+      "drug_a": "Progesterone",
+      "drug_b": "Benzodiazepines",
+      "severity": "moderate",
+      "description": "Progesterone has GABAergic activity and may potentiate sedative effects of benzodiazepines. Increased drowsiness and CNS depression possible. Take progesterone at bedtime and advise patient about additive sedation.",
+      "monitoring": ["sedation_level", "daytime_drowsiness"],
+      "action_required": "counsel_patient"
+    },
+    {
+      "interaction_id": "DI005",
+      "drug_a": "Progesterone",
+      "drug_b": "SSRIs",
+      "severity": "info",
+      "description": "Progesterone's GABA-enhancing effects may complement SSRI therapy for mood. No dose adjustment typically needed but monitor for excessive sedation.",
+      "monitoring": ["mood", "sedation"],
+      "action_required": "monitor"
+    },
+    {
+      "interaction_id": "DI006",
+      "drug_a": "NP Thyroid",
+      "drug_b": "Calcium supplements",
+      "severity": "moderate",
+      "description": "Calcium can reduce absorption of thyroid hormone. Separate administration by at least 4 hours. Take thyroid medication on empty stomach in the morning, calcium later in the day.",
+      "monitoring": ["tsh"],
+      "action_required": "separate_dosing"
+    },
+    {
+      "interaction_id": "DI007",
+      "drug_a": "NP Thyroid",
+      "drug_b": "Iron supplements",
+      "severity": "moderate",
+      "description": "Iron can reduce absorption of thyroid hormone. Separate administration by at least 4 hours.",
+      "monitoring": ["tsh"],
+      "action_required": "separate_dosing"
+    },
+    {
+      "interaction_id": "DI008",
+      "drug_a": "Testosterone",
+      "drug_b": "Oral contraceptives",
+      "severity": "major",
+      "description": "Oral contraceptives significantly increase SHBG, which binds and inactivates testosterone. Co-administration defeats the purpose of testosterone therapy. Recommend alternative contraception.",
+      "monitoring": ["shbg", "free_testosterone"],
+      "action_required": "avoid_combination"
+    },
+    {
+      "interaction_id": "DI009",
+      "drug_a": "DHEA",
+      "drug_b": "Testosterone",
+      "severity": "info",
+      "description": "DHEA is a precursor to testosterone. Co-administration may lead to higher-than-expected testosterone levels. Monitor total and free testosterone more closely.",
+      "monitoring": ["total_testosterone", "free_testosterone"],
+      "action_required": "monitor"
+    },
+    {
+      "interaction_id": "DI010",
+      "drug_a": "Testosterone",
+      "drug_b": "Corticosteroids",
+      "severity": "moderate",
+      "description": "Chronic corticosteroid use can suppress endogenous testosterone production and increase SHBG. May require higher testosterone replacement doses. Monitor testosterone levels and adjust accordingly.",
+      "monitoring": ["total_testosterone", "shbg"],
+      "action_required": "monitor_and_adjust"
+    }
+  ]
+}

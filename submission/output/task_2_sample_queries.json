@@ -1,0 +1,101 @@
+{
+  "patient_context": [
+    {
+      "document_id": "patient_P201_E201-1",
+      "content": "Patient Lauren (P201), Age 40. Encounter date: 2025-03-15. Summary: Initial consult for weight gain (1.5-2 years), fatigue, mood changes, hair loss. Labs show critically low total testosterone (14 ng/dL), low free testosterone (16 pg/mL), low progesterone, elevated SHBG (62 nmol/L), inflammatory cholesterol pattern, normal estradiol. Family history of high cholesterol and heart disease (grandmother died of heart attack). Diagnosed perimenopause with hormonal imbalance. Started testosterone cream (topical, daily AM) and bioidentical progesterone (oral, cycle day 14-28). Patient preferred cream over injectable. Plan to recheck symptoms at 6 weeks, retest labs at 3 months.. Lab results: total_testosterone: 14 ng/dL, free_testosterone: 16 pg/mL, progesterone: 3.2 ng/mL, estradiol: 65 pg/mL, shbg: 62 nmol/L, total_cholesterol: 228 mg/dL, hematocrit: 38.5 %, Started medications: Testosterone Cream, Progesterone Capsule. Symptoms: weight_gain, fatigue, low_motivation, brain_fog, hair_loss, poor_sleep_quality, emotional_instability, pms. ",
+      "metadata": {
+        "encounter_id": "E201-1",
+        "type": "patient_history",
+        "date": "2025-03-15",
+        "patient_id": "P201"
+      },
+      "similarity_score": 0.4676855206489563
+    }
+  ],
+  "guidelines": [
+    {
+      "document_id": "guideline_GL002",
+      "content": "Guideline: Hematocrit Monitoring on Testosterone Therapy. Content: Monitor hematocrit (HCT) at baseline and every 3 months on testosterone therapy. If HCT exceeds 48% in women, increase monitoring frequency. If HCT exceeds 51%, consider dose reduction or discontinuation. Polycythemia risk increases with testosterone dose and duration.. Applies to: Testosterone Cream, Testosterone Cypionate. ",
+      "metadata": {
+        "guideline_id": "GL002",
+        "title": "Hematocrit Monitoring on Testosterone Therapy",
+        "type": "guideline",
+        "category": "hematocrit_safety"
+      },
+      "similarity_score": 0.3355265259742737
+    },
+    {
+      "document_id": "guideline_GL001",
+      "content": "Guideline: Testosterone Replacement Monitoring in Women. Content: Monitor total testosterone, free testosterone, and SHBG at baseline and every 3 months during treatment. Target total testosterone 30-70 ng/dL for women. If total testosterone exceeds 70 ng/dL, reduce dose. If below 20 ng/dL after 6 weeks of treatment, consider dose increase.. Applies to: Testosterone Cream, Testosterone Cypionate. ",
+      "metadata": {
+        "category": "testosterone_monitoring",
+        "type": "guideline",
+        "title": "Testosterone Replacement Monitoring in Women",
+        "guideline_id": "GL001"
+      },
+      "similarity_score": 0.3984560966491699
+    }
+  ],
+  "interactions": [
+    {
+      "document_id": "interaction_DI003",
+      "content": "Drug Interaction between Testosterone and Insulin. Severity: moderate. Description: Testosterone may improve insulin sensitivity, potentially requiring insulin dose reduction. Monitor blood glucose more frequently when initiating testosterone therapy in diabetic patients.. Monitoring required: fasting_glucose, hba1c. Action required: monitor. ",
+      "metadata": {
+        "severity": "moderate",
+        "interaction_id": "DI003",
+        "drug_a": "Testosterone",
+        "drug_b": "Insulin",
+        "type": "drug_interaction"
+      },
+      "similarity_score": 0.2661486864089966
+    },
+    {
+      "document_id": "interaction_DI002",
+      "content": "Drug Interaction between Testosterone and Warfarin. Severity: major. Description: Testosterone may increase the anticoagulant effect of warfarin, increasing bleeding risk. INR should be monitored closely when starting or adjusting testosterone.. Monitoring required: INR, signs_of_bleeding. Action required: adjust_dose_and_monitor. ",
+      "metadata": {
+        "severity": "major",
+        "interaction_id": "DI002",
+        "type": "drug_interaction",
+        "drug_b": "Warfarin",
+        "drug_a": "Testosterone"
+      },
+      "similarity_score": 0.3728405237197876
+    },
+    {
+      "document_id": "interaction_DI008",
+      "content": "Drug Interaction between Testosterone and Oral contraceptives. Severity: major. Description: Oral contraceptives significantly increase SHBG, which binds and inactivates testosterone. Co-administration defeats the purpose of testosterone therapy. Recommend alternative contraception.. Monitoring required: shbg, free_testosterone. Action required: avoid_combination. ",
+      "metadata": {
+        "severity": "major",
+        "interaction_id": "DI008",
+        "drug_b": "Oral contraceptives",
+        "type": "drug_interaction",
+        "drug_a": "Testosterone"
+      },
+      "similarity_score": 0.41922855377197266
+    },
+    {
+      "document_id": "interaction_DI010",
+      "content": "Drug Interaction between Testosterone and Corticosteroids. Severity: moderate. Description: Chronic corticosteroid use can suppress endogenous testosterone production and increase SHBG. May require higher testosterone replacement doses. Monitor testosterone levels and adjust accordingly.. Monitoring required: total_testosterone, shbg. Action required: monitor_and_adjust. ",
+      "metadata": {
+        "severity": "moderate",
+        "type": "drug_interaction",
+        "drug_a": "Testosterone",
+        "drug_b": "Corticosteroids",
+        "interaction_id": "DI010"
+      },
+      "similarity_score": 0.42959147691726685
+    },
+    {
+      "document_id": "interaction_DI009",
+      "content": "Drug Interaction between DHEA and Testosterone. Severity: info. Description: DHEA is a precursor to testosterone. Co-administration may lead to higher-than-expected testosterone levels. Monitor total and free testosterone more closely.. Monitoring required: total_testosterone, free_testosterone. Action required: monitor. ",
+      "metadata": {
+        "drug_a": "DHEA",
+        "type": "drug_interaction",
+        "interaction_id": "DI009",
+        "drug_b": "Testosterone",
+        "severity": "info"
+      },
+      "similarity_score": 0.46025097370147705
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "transcripts": {
+    "T001": {
+      "encounter_metadata": {
+        "encounter_type": "initial_telemed",
+        "chief_complaint": "Weight gain, fatigue, inability to lose weight despite exercise and healthy eating",
+        "patient_id": "P201",
+        "provider": "Dr. Mitchell"
+      },
+      "labs_discussed": {
+        "total_testosterone": {"value": 14, "unit": "ng/dL", "flag": "critical_low", "context": "Should be at least 30, patient has 14. Significantly low for age 40."},
+        "free_testosterone": {"value": 16, "unit": "pg/mL", "flag": "low", "context": "Should be 30-40, patient has 16."},
+        "progesterone": {"value": null, "flag": "low", "context": "Lower than it should be, fluctuating during perimenopause."},
+        "estradiol": {"value": null, "flag": "normal", "context": "Normal estrogen levels noted."},
+        "shbg": {"value": 62, "unit": "nmol/L", "flag": "high", "context": "Elevated at 62, indicates hormonal fluctuations and increased binding."},
+        "total_cholesterol": {"value": null, "flag": "high", "context": "Inflammatory cholesterol pattern, recent elevation correlating with hormonal shifts. Family history of high cholesterol."}
+      },
+      "symptoms_reported": {
+        "current": ["weight_gain", "fatigue", "low_motivation", "brain_fog", "hair_loss", "poor_sleep_quality", "emotional_instability", "pms", "clothes_not_fitting"],
+        "improved": [],
+        "new": [],
+        "unchanged": ["sleep_can_fall_asleep_but_less_rested"]
+      },
+      "family_history": {
+        "cholesterol": "Mother and grandmother had high cholesterol",
+        "cardiovascular": "Grandmother died of heart attack"
+      },
+      "medications_discussed": {
+        "continued": [],
+        "added": [
+          {"product": "Testosterone Cream", "route": "topical", "application": "forearm or inner thigh", "frequency": "daily_morning", "reason": "Low testosterone causing weight gain, fatigue, hair loss, low motivation"},
+          {"product": "Progesterone Capsule", "route": "oral", "frequency": "cycle_day_14_to_28_at_bedtime", "instruction": "Take with healthy fat", "reason": "Hormonal balance, sleep support, estrogen detox, anxiety via GABA"}
+        ],
+        "discontinued": []
+      },
+      "supplements_discussed": ["adaptogens", "ashwagandha", "magnesium_glycinate", "nutrafol_balance"],
+      "clinical_decisions": [
+        {"decision": "start_testosterone_cream", "rationale": "Total T=14 and free T=16 critically low for age 40, causing weight gain, fatigue, hair loss, low metabolism", "confidence": "explicit"},
+        {"decision": "start_progesterone", "rationale": "Low progesterone from perimenopause and stress, causing hormonal imbalance, poor sleep, anxiety", "confidence": "explicit"},
+        {"decision": "patient_chose_cream_over_injection", "rationale": "Patient preference to avoid injectables. Physician noted cream may be less effective with elevated SHBG binders >50", "confidence": "explicit"},
+        {"decision": "no_statin_needed", "rationale": "Cholesterol elevation is inflammatory from hormonal fluctuations, not necessarily genetic. Balancing hormones should address it.", "confidence": "explicit"},
+        {"decision": "recheck_6_weeks", "rationale": "Internal symptom check: motivation, hair, sleep, overall feeling. Send message if no improvement for dose change.", "confidence": "explicit"},
+        {"decision": "retest_3_months", "rationale": "Full lab retest to verify hormone balance and cholesterol response", "confidence": "explicit"}
+      ],
+      "safety_flags": [
+        {"flag": "family_history_cardiovascular", "detail": "Mother and grandmother had high cholesterol. Grandmother died of heart attack.", "action": "Monitor cholesterol response to hormonal balancing"},
+        {"flag": "inflammatory_cholesterol_pattern", "detail": "Recent cholesterol elevation correlating with hormonal fluctuations. 10-year untreated elevation increases heart attack/stroke risk.", "action": "Recheck cholesterol at 3 months. If not improving with hormonal balance, consider further intervention."},
+        {"flag": "elevated_shbg_may_bind_cream", "detail": "SHBG at 62 may bind topical testosterone, reducing efficacy. Physician noted binders >50 usually warrant injection.", "action": "Monitor testosterone response. If cream ineffective at 6 weeks, consider switching to injection."}
+      ],
+      "follow_up_plan": {
+        "next_visit": "3 months",
+        "interim_check": "6 weeks symptom check via message",
+        "labs_to_retest": ["total_testosterone", "free_testosterone", "progesterone", "estradiol", "shbg", "total_cholesterol"],
+        "patient_instructions": [
+          "Apply testosterone cream every morning on forearm or inner thigh",
+          "Take progesterone at bedtime with healthy fat, cycle day 14 to 28",
+          "Count cycle days: day 1 = first day of bleeding, start progesterone on day 14",
+          "At 6 weeks check: motivation, hair, sleep, overall feeling",
+          "If no improvement at 6 weeks, message provider for dose change"
+        ]
+      },
+      "expected_signals": [
+        {"signal_type": "threshold", "description": "Total testosterone critically low at 14 ng/dL (reference: 15-70)", "priority": "critical"},
+        {"signal_type": "threshold", "description": "Free testosterone low at 16 pg/mL (reference: 1.0-6.4 conventional, but physician uses 30-40 optimal)", "priority": "warning"},
+        {"signal_type": "threshold", "description": "SHBG elevated at 62 nmol/L (reference: 18-60), indicating hormonal binding concern", "priority": "warning"},
+        {"signal_type": "trend", "description": "Cholesterol recently elevated with family history of cardiovascular disease", "priority": "warning"},
+        {"signal_type": "interaction", "description": "Elevated SHBG may reduce effectiveness of topical testosterone cream vs injection", "priority": "info"},
+        {"signal_type": "gap", "description": "Hematocrit baseline not explicitly discussed before starting testosterone", "priority": "info"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "patients": {
+    "P201": {
+      "demographics": {"age": 40, "sex": "female", "name": "Lauren"},
+      "encounters": [
+        {
+          "encounter_id": "E201-1",
+          "date": "2025-03-15",
+          "type": "initial_telemed",
+          "provider": "Dr. Mitchell",
+          "summary": "Initial consult for weight gain (1.5-2 years), fatigue, mood changes, hair loss. Labs show critically low total testosterone (14 ng/dL), low free testosterone (16 pg/mL), low progesterone, elevated SHBG (62 nmol/L), inflammatory cholesterol pattern, normal estradiol. Family history of high cholesterol and heart disease (grandmother died of heart attack). Diagnosed perimenopause with hormonal imbalance. Started testosterone cream (topical, daily AM) and bioidentical progesterone (oral, cycle day 14-28). Patient preferred cream over injectable. Plan to recheck symptoms at 6 weeks, retest labs at 3 months.",
+          "labs": {
+            "total_testosterone": {"value": 14, "unit": "ng/dL", "flag": "critical_low", "date": "2025-03-10"},
+            "free_testosterone": {"value": 16, "unit": "pg/mL", "flag": "low", "date": "2025-03-10"},
+            "progesterone": {"value": 3.2, "unit": "ng/mL", "flag": "low", "date": "2025-03-10"},
+            "estradiol": {"value": 65, "unit": "pg/mL", "flag": "normal", "date": "2025-03-10"},
+            "shbg": {"value": 62, "unit": "nmol/L", "flag": "high", "date": "2025-03-10"},
+            "total_cholesterol": {"value": 228, "unit": "mg/dL", "flag": "high", "date": "2025-03-10"},
+            "hematocrit": {"value": 38.5, "unit": "%", "flag": "normal", "date": "2025-03-10"}
+          },
+          "medications_started": ["Testosterone Cream", "Progesterone Capsule"],
+          "medications_stopped": [],
+          "diagnoses": ["perimenopause", "hormone_imbalance", "low_testosterone"],
+          "symptoms": ["weight_gain", "fatigue", "low_motivation", "brain_fog", "hair_loss", "poor_sleep_quality", "emotional_instability", "pms"],
+          "follow_up": "3 months",
+          "interim_check": "6 weeks symptom check"
+        }
+      ]
+    },
+    "P202": {
+      "demographics": {"age": 48, "sex": "female", "name": "Sarah"},
+      "encounters": [
+        {
+          "encounter_id": "E202-1",
+          "date": "2024-09-10",
+          "type": "initial_telemed",
+          "provider": "Dr. Mitchell",
+          "summary": "Initial consult for fatigue, low libido, weight gain around midsection. Labs show low total testosterone (18 ng/dL), low progesterone (2.1 ng/mL), normal estradiol, elevated TSH (4.8 mIU/L suggesting subclinical hypothyroidism). Started testosterone cypionate injection and progesterone capsule. Also started NP Thyroid for thyroid optimization.",
+          "labs": {
+            "total_testosterone": {"value": 18, "unit": "ng/dL", "flag": "low", "date": "2024-09-05"},
+            "free_testosterone": {"value": 2.1, "unit": "pg/mL", "flag": "low", "date": "2024-09-05"},
+            "progesterone": {"value": 2.1, "unit": "ng/mL", "flag": "low", "date": "2024-09-05"},
+            "estradiol": {"value": 72, "unit": "pg/mL", "flag": "normal", "date": "2024-09-05"},
+            "tsh": {"value": 4.8, "unit": "mIU/L", "flag": "high", "date": "2024-09-05"},
+            "total_cholesterol": {"value": 195, "unit": "mg/dL", "flag": "normal", "date": "2024-09-05"},
+            "hematocrit": {"value": 40.1, "unit": "%", "flag": "normal", "date": "2024-09-05"}
+          },
+          "medications_started": ["Testosterone Cypionate", "Progesterone Capsule", "NP Thyroid"],
+          "medications_stopped": [],
+          "diagnoses": ["perimenopause", "subclinical_hypothyroidism", "low_testosterone"],
+          "symptoms": ["fatigue", "low_libido", "weight_gain", "cold_intolerance", "dry_skin"],
+          "follow_up": "3 months"
+        },
+        {
+          "encounter_id": "E202-2",
+          "date": "2024-12-12",
+          "type": "follow_up",
+          "provider": "Dr. Mitchell",
+          "summary": "3-month follow-up. Patient reports improved energy, better libido, lost 4 lbs. Labs show improved testosterone (42 ng/dL), progesterone now 8.5 ng/mL, TSH improved to 2.3 mIU/L. Hematocrit stable at 41.2%. Continue current regimen for another 3 months.",
+          "labs": {
+            "total_testosterone": {"value": 42, "unit": "ng/dL", "flag": "normal", "date": "2024-12-08"},
+            "free_testosterone": {"value": 3.8, "unit": "pg/mL", "flag": "normal", "date": "2024-12-08"},
+            "progesterone": {"value": 8.5, "unit": "ng/mL", "flag": "normal", "date": "2024-12-08"},
+            "tsh": {"value": 2.3, "unit": "mIU/L", "flag": "normal", "date": "2024-12-08"},
+            "hematocrit": {"value": 41.2, "unit": "%", "flag": "normal", "date": "2024-12-08"}
+          },
+          "medications_started": [],
+          "medications_stopped": [],
+          "diagnoses": ["perimenopause", "subclinical_hypothyroidism"],
+          "symptoms": ["mild_fatigue", "improved_libido"],
+          "follow_up": "3 months"
+        }
+      ]
+    },
+    "P203": {
+      "demographics": {"age": 55, "sex": "female", "name": "Maria"},
+      "encounters": [
+        {
+          "encounter_id": "E203-1",
+          "date": "2025-01-20",
+          "type": "initial_telemed",
+          "provider": "Dr. Mitchell",
+          "summary": "Post-menopausal patient with hot flashes, night sweats, insomnia, and joint pain. Labs show very low testosterone (8 ng/dL), undetectable progesterone, low estradiol (12 pg/mL), elevated LDL (155 mg/dL). Started testosterone cream, progesterone, and estradiol patch. Discussed cardiovascular risk given lipid profile.",
+          "labs": {
+            "total_testosterone": {"value": 8, "unit": "ng/dL", "flag": "critical_low", "date": "2025-01-15"},
+            "free_testosterone": {"value": 0.8, "unit": "pg/mL", "flag": "critical_low", "date": "2025-01-15"},
+            "progesterone": {"value": 0.3, "unit": "ng/mL", "flag": "low", "date": "2025-01-15"},
+            "estradiol": {"value": 12, "unit": "pg/mL", "flag": "low", "date": "2025-01-15"},
+            "total_cholesterol": {"value": 242, "unit": "mg/dL", "flag": "high", "date": "2025-01-15"},
+            "ldl": {"value": 155, "unit": "mg/dL", "flag": "high", "date": "2025-01-15"},
+            "hematocrit": {"value": 37.8, "unit": "%", "flag": "normal", "date": "2025-01-15"}
+          },
+          "medications_started": ["Testosterone Cream", "Progesterone Capsule"],
+          "medications_stopped": [],
+          "diagnoses": ["menopause", "hypercholesterolemia", "low_testosterone"],
+          "symptoms": ["hot_flashes", "night_sweats", "insomnia", "joint_pain", "fatigue", "low_libido"],
+          "follow_up": "3 months"
+        }
+      ]
+    }
+  }
+}

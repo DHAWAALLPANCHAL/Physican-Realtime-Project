@@ -1,0 +1,127 @@
+{
+  "description": "De-identified physician-patient conversation transcripts segmented for streaming processing. Based on real clinical encounter structure.",
+  "transcripts": [
+    {
+      "transcript_id": "T001",
+      "encounter_type": "Women's - Initial Telemed",
+      "patient_id": "P201",
+      "duration_minutes": 31,
+      "segments": [
+        {
+          "segment_index": 0,
+          "timestamp_start": "00:00:00",
+          "timestamp_end": "00:05:00",
+          "speakers": ["physician", "patient"],
+          "text": [
+            {"speaker": "patient", "text": "Hello."},
+            {"speaker": "physician", "text": "Okay, let me share my screen real quick. There we go."},
+            {"speaker": "physician", "text": "I'm Dr. Mitchell. Is it Lauren? Okay."},
+            {"speaker": "patient", "text": "Yes. Nice to meet you."},
+            {"speaker": "physician", "text": "Nice meeting you. I am a gynecologist. I also do functional medicine. And so what I tend to do is look more at the ideal range versus the conventional range where a lot of times you'll get told everything is normal."},
+            {"speaker": "physician", "text": "And so in your ideal range of some of your labs, they're off a bit. And I know one of your main concerns is not being able to lose weight or you've gained some weight. Can you tell me a little bit about that or when all of that started or what your concerns are?"},
+            {"speaker": "patient", "text": "Yeah, I think it's been around a year and a half, maybe even two years now. I just started gaining weight and I thought it was because I was doing more lifting classes, but then I realized it was all in my stomach and thighs and arms and it wasn't muscle and my clothes stopped fitting which is very abnormal for me."}
+          ]
+        },
+        {
+          "segment_index": 1,
+          "timestamp_start": "00:05:00",
+          "timestamp_end": "00:10:00",
+          "speakers": ["physician", "patient"],
+          "text": [
+            {"speaker": "physician", "text": "I'm working out. I'm eating right. I'm doing healthier than I've ever been. And why is this happening, that kind of thing?"},
+            {"speaker": "patient", "text": "Yes. Yes."},
+            {"speaker": "physician", "text": "How's your sleeping? Are you sleeping pretty good or has that been a little kind of up and down at times where you don't feel as rested sometimes at night when you sleep or any anxiety, anything like that?"},
+            {"speaker": "patient", "text": "I think when this first started, I did have a lot of anxiety. I was in a bad job situation, so I kind of just assumed that. I would say my sleep is pretty good for the most part. I can fall asleep easily. Sometimes I get better sleeps than others. It's not a major concern though."},
+            {"speaker": "physician", "text": "I'm just reading your labs because even though a lot of times, especially with women, we still make it through. We say it's fine, but it may represent an imbalance that we need to address so that your body resets itself. Because what we tend to do is say yeah I am stressed at work but I'm handling it. But there's some things that may show that we need to address."},
+            {"speaker": "physician", "text": "So, it's not like it used to be. You still sleep, but there are sometimes you struggle and feel less rested at times."},
+            {"speaker": "patient", "text": "Yes. I would say I feel less rested."},
+            {"speaker": "physician", "text": "What about more PMS sometimes than you used to have or is that week or two before your period pretty stable for you? No issues?"},
+            {"speaker": "patient", "text": "I would feel maybe just more emotional. Yes."},
+            {"speaker": "physician", "text": "Does that affect work? Where sometimes you're PMSing, don't react to that, move on. And then there are other times the same thing could happen and you're laughing and joking. Is that kind of so just more emotional up and down?"},
+            {"speaker": "patient", "text": "Maybe. Okay."},
+            {"speaker": "physician", "text": "And your cholesterol, there's a little tick in your cholesterol. Has that just been recently?"},
+            {"speaker": "patient", "text": "No, last year it was a little bit higher. I have a family history of high cholesterol. My mom and grandma had very high cholesterol. My grandma died of a heart attack."},
+            {"speaker": "physician", "text": "But have you had elevated cholesterol every time you've gotten your blood checked or just recently?"},
+            {"speaker": "patient", "text": "No, I would say in the last year or two."}
+          ]
+        },
+        {
+          "segment_index": 2,
+          "timestamp_start": "00:10:00",
+          "timestamp_end": "00:15:00",
+          "speakers": ["physician", "patient"],
+          "text": [
+            {"speaker": "physician", "text": "Because that's important just so that I can read what I'm reading correctly. So this is inflammatory cholesterol and it doesn't necessarily mean that it's genetic. It could mean that you still respond the same way your mother and your grandmother did when there's hormone fluctuations and when you eventually lose your hormones."},
+            {"speaker": "physician", "text": "One of the triggers is because your test shows that you are having hormonal fluctuations that would be considered in that 38 to 55 perimenopausal range, which means you're not menopausal and it's still there but your hormones fluctuate. So, what I'm seeing here is a normal estrogen."},
+            {"speaker": "physician", "text": "Where were you in the cycle? Starting going towards the next period or next ovulation?"},
+            {"speaker": "patient", "text": "So, that's the thing. I've been having my period pretty consistently every 28 to 30 days. But when I got my blood work done, I literally had it two weeks later which was during my blood test and that's abnormal. That doesn't normally happen. And it wasn't as normal as the one two weeks before."},
+            {"speaker": "physician", "text": "Was the emotional part of it there after your period and then when this happened which would have been sort of headed towards ovulation?"},
+            {"speaker": "patient", "text": "I don't really feel like the PMS was there the first time when I had it on my normal schedule, it didn't really feel like I was on my period, but I was bleeding normal and then it left and then I started feeling more like I was on my period two weeks later and then had more bleeding and I was like, that doesn't usually happen."},
+            {"speaker": "physician", "text": "There's no rhyme or rhythm to it. So what I'm saying is real. And what happens is this is why you feel all over the place because perimenopause kind of does what it wants. Our progesterone hormone is important because it controls deep restful restorative sleep. It's anti-inflammatory. It helps with anxiety because it produces GABA. Also it kind of detoxes the estrogen. And it's also borrowed by stress responses."},
+            {"speaker": "physician", "text": "So if you were going through stress right then, it might have borrowed some of your progesterone and left you a little imbalanced around that time."}
+          ]
+        },
+        {
+          "segment_index": 3,
+          "timestamp_start": "00:15:00",
+          "timestamp_end": "00:20:00",
+          "speakers": ["physician", "patient"],
+          "text": [
+            {"speaker": "physician", "text": "So the progesterone, it appears that it's fluctuating. You have low testosterone. And when we look at how did you get low testosterone -- your cholesterol is up in an inflammatory stress pattern. And you have 62 of sex hormone binding globulin which is a globulin that only elevates when there's hormonal fluctuations. It's like the mitigator. It comes in and tries to maybe block off some of the estrogen when the progesterone is not quite doing its job."},
+            {"speaker": "physician", "text": "So again, hormonal fluctuations during perimenopause that are exaggerated when you're going through a deadline or stressful times."},
+            {"speaker": "physician", "text": "So, one of the things that we do to equalize is just maybe do two or three months. Basically the fluctuations have created a protective stance which is the binders. So it means that what you're feeling is all coming from your hormones not being their normal clockwork balance."},
+            {"speaker": "physician", "text": "When it tries to accommodate, sometimes it drops our testosterone because testosterone needs a balanced estrogen and progesterone each month. And when you do this it drops, and yours has dropped significantly for age 40, and you were at the end of a period going to the next but it shouldn't be this low. Same with your progesterone. It's lower than it should be."},
+            {"speaker": "physician", "text": "So binders confirm fluctuations and the elevated cholesterol confirms fluctuations. We don't need to treat any of those because if you balance -- and that's what our mothers and grandmothers didn't have the opportunity to hear and see -- they would be put on statins and then be high risk for heart attack and strokes."},
+            {"speaker": "physician", "text": "But the most important issue for you for your weight gain is probably this lack of testosterone and your performance. If we look at there's a total testosterone and then there's what's circulating. So if we look at what I have in the bank and what I have in my wallet -- in your bank you should have 30 on the low side and you have 14. And then in your wallet, you should be walking around with 30 to 40 and you have 16."},
+            {"speaker": "physician", "text": "So, clearly testosterone -- the other symptoms: focus, motivation, it's harder. Your joints and muscles don't recover as fast because of the low progesterone. You're really not having good neurochemical sleep all of the time. And then you're putting more mental effort into doing the things that you actually like to do. Low testosterone means depressed mood, low motivation, low metabolism, the rate in which your body burns calories."}
+          ]
+        },
+        {
+          "segment_index": 4,
+          "timestamp_start": "00:20:00",
+          "timestamp_end": "00:25:00",
+          "speakers": ["physician", "patient"],
+          "text": [
+            {"speaker": "physician", "text": "So for you, I would probably at least do three months of a balancer of estrogen and progesterone to support your own testosterone, and micro dose a little testosterone to get that level up. You're on the lower part of the empty for testosterone. And at 40, that's low."},
+            {"speaker": "physician", "text": "Your progesterone is plant-based bioidentical. You would take it two weeks of the month, ovulation, cycle day 14 to your next cycle for three months. We would retest in three months to see where everybody is and then make decisions about whether we're properly balanced. Have we addressed whatever stressors that caused you to get there?"},
+            {"speaker": "physician", "text": "Are there work stresses or had there been deadlines or travel or anything like that that could have kicked it off or accelerated it?"},
+            {"speaker": "patient", "text": "Probably, I mean not now, work is much better, but when this all started, definitely."},
+            {"speaker": "physician", "text": "And that probably pulled your progesterone. All perimenopause means is I just don't recover as fast like I did when I was 16 or 25. And that starts about 38, the resilience of that."},
+            {"speaker": "physician", "text": "So just taking the progesterone replaces that from a neurochemical level. It balances the estrogen. You see the insulin resistance turn off and then the binders go down."},
+            {"speaker": "physician", "text": "And if you're lacking the neurochemical for deep sleep, your adrenal glands can sense that even though maybe you don't really sense it. And then to recover that testosterone -- the membership includes your repeat lab testing. It includes your visits with me. It includes whatever dosing changes we need to do based on symptoms over that three months."},
+            {"speaker": "physician", "text": "So let's say you started the testosterone, you started the progesterone, six weeks in it's like I don't feel a difference in my muscle, my sex drive, my focus -- we would make a dose change because we want to make as many adjustments as we can based on your symptoms so that when we meet at 3 months we're deciding are we done with all of this."},
+            {"speaker": "physician", "text": "At your age you very well could be done, and then put in adaptogen support. Magnesium glycinate at bedtime, maybe some ashwagandha. If the stressor that caused it all is gone, your body may be able to support itself. Are you taking any supplements right now?"},
+            {"speaker": "patient", "text": "Yeah, I just started taking one that was recommended for hair."},
+            {"speaker": "physician", "text": "If it has adaptogens in it, you're getting some support there. When testosterone is this low, you start having shedding from the hair follicle. A lot of times right up in this area because testosterone is needed to nourish the follicle. So any one of them that is severely low will cause that."}
+          ]
+        },
+        {
+          "segment_index": 5,
+          "timestamp_start": "00:25:00",
+          "timestamp_end": "00:31:56",
+          "speakers": ["physician", "patient"],
+          "text": [
+            {"speaker": "physician", "text": "So I'd recommend the testosterone and the progesterone together. I can give you some adaptogen recommendations as well. How does that sound? Any questions?"},
+            {"speaker": "patient", "text": "What form is this? Are these pill forms or is this an injection or how does it work?"},
+            {"speaker": "physician", "text": "So the progesterone is a capsule of plant-based progesterone. It's extracted from yams, bioidentical. You would take that at night at bedtime with a healthy fat. Progesterone is always the calmer, there's no issue associated with progesterone."},
+            {"speaker": "physician", "text": "The testosterone can come in a cream. You have a bit of binder. So the problem with using the cream is you use it, you're feeling it, and then a couple weeks you don't feel it anymore. Then you have to increase because it's being bound by these binders. We also have a micro dose injectable -- you'll get a little vial of the testosterone, you'll pull up 10 units in the little insulin syringe and use that twice a week in the morning, you just inject and go."},
+            {"speaker": "physician", "text": "And then your progesterone is cycle day 14 to 28, with the first day you bleed being cycle day one. Each month for three months and then we retest. If everything is up and where it needs to be and your cholesterol is starting to go down, that means we have satisfied why your body feels out of balance."},
+            {"speaker": "patient", "text": "So you could balance it in three months hopefully?"},
+            {"speaker": "physician", "text": "That would be what we're going for, yes."},
+            {"speaker": "patient", "text": "And if I didn't want to do the injections, I could do a cream and see if that helps?"},
+            {"speaker": "physician", "text": "You could do the cream. The only downside to the cream is if you create binders, then you either have to convert over to the injection. But the cream you would do forearm or inner thigh every morning and we see how we do and you could always change over."},
+            {"speaker": "patient", "text": "I think I would rather do the cream. I don't really want to do an injectable if I don't have to, but I do want to try it because I do want to see if we can balance this."},
+            {"speaker": "physician", "text": "And just remember, apply it in the morning and be consistent about it. It's going to help with the hair loss too. Your hair loss is coming from testosterone deficiency."},
+            {"speaker": "physician", "text": "So I'll send the treatment plan with the testosterone cream and the progesterone. Your progesterone -- just take it with a healthy fat. Do you know how to count your cycle days? The first day you bleed all the way to 14."},
+            {"speaker": "patient", "text": "So, the first day I bleed then count to 14?"},
+            {"speaker": "physician", "text": "Exactly. So cycle day 14 is ovulation time. You're taking the progesterone from ovulation to the next period, two weeks. Not after the period -- ovulation to the next period. That second half of the 28 day menstrual cycle. And if you get confused, just send us a message and we'll walk you through it again."},
+            {"speaker": "physician", "text": "And again, six weeks, just do an internal check. Is my motivation better, is my hair doing better, am I sleeping better, do I overall feel good? If not, send me a message so that we can discuss a dose change instead of waiting till 3 months to get information."},
+            {"speaker": "patient", "text": "Six weeks. Okay. Great. Thank you."},
+            {"speaker": "physician", "text": "You're welcome. Talk to you soon. Bye."},
+            {"speaker": "patient", "text": "Thank you. Bye."}
+          ]
+        }
+      ]
+    }
+  ]
+}

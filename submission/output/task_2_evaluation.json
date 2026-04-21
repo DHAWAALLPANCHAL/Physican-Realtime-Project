@@ -1,0 +1,60 @@
+{
+  "queries": [
+    {
+      "query": "testosterone monitoring protocol",
+      "description": "Should retrieve testosterone monitoring guidelines",
+      "retrieved_count": 3,
+      "relevant_count": 2,
+      "precision": 0.6666666666666666,
+      "mrr": 1.0
+    },
+    {
+      "query": "patient with high cholesterol and family history",
+      "description": "Should retrieve relevant patient histories",
+      "retrieved_count": 3,
+      "relevant_count": 2,
+      "precision": 0.6666666666666666,
+      "mrr": 0.0
+    },
+    {
+      "query": "testosterone and warfarin interaction",
+      "description": "Should retrieve drug interaction information",
+      "retrieved_count": 3,
+      "relevant_count": 3,
+      "precision": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "query": "progesterone dosing for perimenopause",
+      "description": "Should retrieve progesterone guidelines",
+      "retrieved_count": 3,
+      "relevant_count": 1,
+      "precision": 0.3333333333333333,
+      "mrr": 0.0
+    },
+    {
+      "query": "patient P201 lab results",
+      "description": "Should retrieve patient P201 history",
+      "retrieved_count": 3,
+      "relevant_count": 3,
+      "precision": 1.0,
+      "mrr": 1.0
+    }
+  ],
+  "precision_at_3": [
+    0.6666666666666666,
+    0.6666666666666666,
+    1.0,
+    0.3333333333333333,
+    1.0
+  ],
+  "mrr_scores": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0
+  ],
+  "avg_precision_at_3": 0.7333333333333333,
+  "avg_mrr": 0.6
+}

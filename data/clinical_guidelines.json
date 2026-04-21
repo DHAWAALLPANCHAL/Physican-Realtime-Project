@@ -1,0 +1,76 @@
+{
+  "guidelines": [
+    {
+      "guideline_id": "GL001",
+      "category": "testosterone_monitoring",
+      "title": "Testosterone Replacement Monitoring in Women",
+      "content": "Monitor total testosterone, free testosterone, and SHBG at baseline and every 3 months during treatment. Target total testosterone 30-70 ng/dL for women. If total testosterone exceeds 70 ng/dL, reduce dose. If below 20 ng/dL after 6 weeks of treatment, consider dose increase.",
+      "applies_to": ["Testosterone Cream", "Testosterone Cypionate"],
+      "evidence_level": "clinical_consensus"
+    },
+    {
+      "guideline_id": "GL002",
+      "category": "hematocrit_safety",
+      "title": "Hematocrit Monitoring on Testosterone Therapy",
+      "content": "Monitor hematocrit (HCT) at baseline and every 3 months on testosterone therapy. If HCT exceeds 48% in women, increase monitoring frequency. If HCT exceeds 51%, consider dose reduction or discontinuation. Polycythemia risk increases with testosterone dose and duration.",
+      "applies_to": ["Testosterone Cream", "Testosterone Cypionate"],
+      "evidence_level": "clinical_consensus"
+    },
+    {
+      "guideline_id": "GL003",
+      "category": "progesterone_cycling",
+      "title": "Bioidentical Progesterone Cycling Protocol",
+      "content": "Prescribe bioidentical progesterone 100-200mg oral capsule, taken at bedtime with a healthy fat. For cycling women: take cycle day 14 (ovulation) through day 28 (onset of next period). For post-menopausal women: take daily or 25 days on / 5 days off. Progesterone supports deep sleep, reduces anxiety via GABA production, and balances estrogen.",
+      "applies_to": ["Progesterone Capsule"],
+      "evidence_level": "clinical_consensus"
+    },
+    {
+      "guideline_id": "GL004",
+      "category": "shbg_interpretation",
+      "title": "SHBG Interpretation in Hormone Optimization",
+      "content": "Sex Hormone Binding Globulin (SHBG) above 60 nmol/L in women indicates hormonal fluctuations and increased binding of free hormones. Elevated SHBG reduces bioavailable testosterone and estradiol. SHBG typically normalizes when hormonal balance is restored. Consider using testosterone injection instead of cream when SHBG is elevated, as cream-based testosterone may be bound before reaching target tissues.",
+      "applies_to": ["Testosterone Cream", "Testosterone Cypionate"],
+      "evidence_level": "clinical_consensus"
+    },
+    {
+      "guideline_id": "GL005",
+      "category": "cholesterol_monitoring",
+      "title": "Cholesterol Monitoring During Hormonal Imbalance",
+      "content": "Inflammatory cholesterol elevation during perimenopause is often driven by hormonal fluctuations rather than dietary factors. Monitor total cholesterol, LDL, HDL, and triglycerides at baseline and 3 months. If cholesterol normalizes after hormonal balancing, statin therapy may not be needed. Family history of cardiovascular disease increases risk and warrants closer monitoring.",
+      "applies_to": ["perimenopause", "menopause"],
+      "evidence_level": "clinical_consensus"
+    },
+    {
+      "guideline_id": "GL006",
+      "category": "thyroid_optimization",
+      "title": "Thyroid Optimization Protocol",
+      "content": "Optimal TSH range is 1.0-2.5 mIU/L (narrower than conventional 0.4-4.5). TSH above 2.5 with symptoms (fatigue, cold intolerance, weight gain, dry skin) warrants trial of thyroid medication. Start NP Thyroid at 30mg daily, recheck TSH in 6-8 weeks. Titrate by 15-30mg increments until TSH is in optimal range.",
+      "applies_to": ["NP Thyroid"],
+      "evidence_level": "clinical_consensus"
+    },
+    {
+      "guideline_id": "GL007",
+      "category": "follow_up_timing",
+      "title": "Follow-Up and Retest Schedule",
+      "content": "After initiating hormone therapy: 6-week symptom check (via message or brief call), 3-month full lab retest and provider visit. At 3 months, assess: symptom improvement, lab normalization, medication tolerance, need for dose adjustment. If balanced at 3 months, consider maintenance phase with adaptogens and less frequent monitoring.",
+      "applies_to": ["all"],
+      "evidence_level": "clinical_consensus"
+    },
+    {
+      "guideline_id": "GL008",
+      "category": "adaptogens",
+      "title": "Adaptogen Support for Hormonal Health",
+      "content": "Adaptogens (ashwagandha, rhodiola, maca) support adrenal function and hormonal resilience. Magnesium glycinate at bedtime supports sleep and progesterone function. Consider adaptogens as adjunct therapy during hormone optimization, especially when stress is a contributing factor. Many multivitamin/supplement blends include adaptogens.",
+      "applies_to": ["all"],
+      "evidence_level": "clinical_opinion"
+    },
+    {
+      "guideline_id": "GL009",
+      "category": "hair_loss",
+      "title": "Hair Loss in Testosterone Deficiency",
+      "content": "Low testosterone in women can cause diffuse hair thinning, particularly at the temples and crown. Testosterone, estrogen, and progesterone all nourish hair follicles. Restoring testosterone to optimal range (30-70 ng/dL) typically improves hair growth within 3-6 months. Nutritional supplements (biotin, iron, vitamin D) may also support recovery.",
+      "applies_to": ["low_testosterone"],
+      "evidence_level": "clinical_consensus"
+    }
+  ]
+}
